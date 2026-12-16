@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "scope": "本次受审的集数、片段、喜剧目标与交付范围",
+  "phase": "preview",
+  "seconds": 15,
+  "audio_scope": "internal",
+  "script_range": null,
+  "files": {
+    "script": "script.md",
+    "board": "board.json",
+    "playable": "animatic.mp4"
+  },
+  "locks": [],
+  "makers": ["登记实际制作人"],
+  "reviews": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧五轮审核"
+  short_description: "按编剧、导演、场记、剪辑与声音、笑点五轮审核并核查版本证据"
+  default_prompt: "用 $short-drama-five-round-review 按五轮审核这个短剧样片，标出每轮证据和需要返修的地方。"

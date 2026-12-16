@@ -1,0 +1,4 @@
+interface:
+  display_name: "可爱动物短剧"
+  short_description: "将不同动物做成角色稳定、故事有转折、镜头和声音连贯的短视频"
+  default_prompt: "用 $cute-animal-shorts 把我的动物角色和故事做成一集短视频，先给角色设定与分镜。"
