@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1apUNzkESk/?t=55"><strong>▶ 00:55 听原声</strong></a> · <a href="https://www.bilibili.com/video/BV1apUNzkESk/">从头看教程</a><br>
-  <a href="prompt.md">完整提示词</a> · <a href="../../README.md#小灰说它罩着你">对照代码预演</a> · <a href="#在本地跑代码样片">运行样片</a> · <a href="../../skills/README.md">相关 Skills</a>
+  <a href="prompt.md">完整提示词</a> · <a href="../../docs/assets/kitten-comparison.gif">对照代码预演</a> · <a href="#在本地跑代码样片">运行样片</a> · <a href="../../skills/README.md">相关 Skills</a>
 </p>
 
 ## 用两张图复刻
@@ -82,5 +82,9 @@ python animatic.py
 ```shell
 python -X utf8 ../../skills/cute-animal-shorts/scripts/dialogue_preview.py preview --media-dir assets --pair cast.png
 ```
+
+---
+
+双宠分角色写作和场景分离的做法参考了 [guiji-pet-dialogue](https://github.com/10291124jcjc-dotcom/guiji-pet-dialogue/tree/e376212c51922eb78d76d54d22be68324251897a)。
 
 [返回作品集](../../README.md)
